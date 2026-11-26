@@ -55,4 +55,5 @@ fi
 
 echo ""
 echo "Da ghi log vao logs/backup.log"
-
+echo "Kich thuoc file sao luu:"
+du -h "$DUONGDAN"
